@@ -1,14 +1,14 @@
 ---
 title: "MSG Opener for Thunderbird"
 kicker: "Release 2 · Thunderbird add-on"
-status: "0.1.0 disabled after review on 2026-11-02; 0.1.1 fixes the one finding"
+status: "0.1.1 · on the Thunderbird add-on site"
 lede: "A free Thunderbird add-on that opens Outlook .msg files as normal messages, with their attachments, on your own machine."
-description: "MSG Opener for Thunderbird 0.1.0: opens Outlook .msg files in Thunderbird. QA verdict, known limitations, pre-registered targets, licence and source."
+description: "MSG Opener for Thunderbird 0.1.1: opens Outlook .msg files in Thunderbird. QA verdict, known limitations, pre-registered targets, licence and source."
 ---
 
 ## Status
 
-**Version 0.1.0 did not pass review on the Thunderbird add-on site and is disabled there.** The review on 2026-11-02 had one finding: the package held a file and a folder whose names differ only in case, `NOTICE` and `notice/`, which collide on Windows and macOS. The reviewer found nothing else. Version 0.1.1 renames the file and goes to the add-on site for review next. The source is on [GitHub](https://github.com/acalebratliff/msg-for-thunderbird).
+**Version 0.1.1 is on the [Thunderbird add-on site](https://addons.thunderbird.net/en-US/thunderbird/addon/msg-opener/).** Version 0.1.0 did not pass review there and was disabled on 2026-11-02. The review had one finding: the package held a file and a folder whose names differ only in case, `NOTICE` and `notice/`, which collide on Windows and macOS. The reviewer found nothing else. Version 0.1.1 renames the file to `NOTICE.txt` and changes nothing else. It passed review and was live again when we checked on 2026-12-02. The source is on [GitHub](https://github.com/acalebratliff/msg-for-thunderbird).
 {.note}
 
 ## What it does
@@ -35,7 +35,7 @@ Not tested: Windows, macOS, and any other Thunderbird version.
 
 ## QA verdict: SHIP
 
-The QA agent was a separate Claude session and didn't build the add-on. It tested the exact file we built, `msg-opener-for-thunderbird-0.1.0.xpi`, SHA-256 `3f129d040af8566f3749ec6fd58c5d9dc3f8fe9f4765f56fd5a50874321c68a8`. The verdict was SHIP, on 2026-10-08.
+The QA agent was a separate Claude session and didn't build the add-on. It tested the exact file we built, `msg-opener-for-thunderbird-0.1.0.xpi`, SHA-256 `3f129d040af8566f3749ec6fd58c5d9dc3f8fe9f4765f56fd5a50874321c68a8`. The verdict was SHIP, on 2026-10-08. Version 0.1.1 differs from that file only in the renamed `NOTICE.txt` and the version number, so QA was not run again.
 
 The QA reports are internal and not published, so there is no link for the claims below. This section is summarised from our internal QA notes:
 
@@ -74,7 +74,9 @@ We set these targets before release, so the results can't move them. They count 
 
 ## Results
 
-**No checkpoint reached yet.** The listing went live on 2026-10-09, so day 30 is 2026-11-08 and day 90 is 2027-01-07. We'll publish the numbers here, whether we hit the targets or miss them.
+**Day 30, 2026-11-08: no count.** The listing was disabled from 2026-11-02 until 0.1.1 passed review, so day 30 fell while the add-on was not available. We did not record a figure that day.
+
+**2026-12-02, day 54: 60 daily users, no ratings**, from the add-on site. This is not a checkpoint. Day 90 is 2027-01-07, and we'll publish that number here, whether we hit the targets or miss them.
 
 ## Licence and source
 
