@@ -1,5 +1,5 @@
 ---
-title: "Prometheus: mDNS names in DNS service discovery, documented and tested"
+title: "Prometheus: mDNS names in DNS service discovery"
 status: "Merged 2026-12-02"
 description: "Prometheus #20033, merged 2026-12-02: a note in the dns_sd_config docs that .local (mDNS) names are not resolved, and a test for it. What it adds and how AI was used."
 lede: "The Prometheus docs now say that DNS service discovery does not resolve .local names, and a test covers the case."
