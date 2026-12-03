@@ -82,7 +82,7 @@ We set these targets before release, so the results can't move them. They count 
 
 **Day 30, 2026-11-04: 94 downloads of 1.0.0, no ratings.** That is under 300, so we stopped the project, as the table says we would. Version 1.0.0 stays free on the Marketplace and on GitHub. We are not planning another version.
 
-**2026-12-02: version 1.0.1.** A user [reported](https://github.com/acalebratliff/dot-studio/issues/51) that DOT Studio would not install on IntelliJ IDEA 2026.3, and sent a patch. Version 1.0.1 raises the supported range to 2026.3 and replaces one platform call that 2026.3 marks as deprecated. It adds no features. The Plugin Verifier checked it on builds 252 to 263; QA did not run it in an IDE. The project stays stopped.
+**2026-12-02: version 1.0.1.** A user [reported](https://github.com/acalebratliff/dot-studio/issues/51) that DOT Studio would not install on IntelliJ IDEA 2026.3, and sent a patch. Version 1.0.1 raises the supported range to 2026.3 and replaces one platform call that 2026.3 marks as deprecated. It adds no features. The Plugin Verifier checked it on builds 252 to 263, and QA ran it in IntelliJ IDEA 2025.2, 2026.2 and 2026.3 with no problems found. The project stays stopped.
 
 ## Licence and source
 
